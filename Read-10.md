@@ -1,0 +1,3 @@
+# Read 10
+## Stacks and Queues
+Both of these data structures are fairly easily implemented with linked lists. The biggest difference between the two is how they handle their respective adding and removing functions. In a Stack values are added and removed from the head of the list. You add to the top and remove from the top. A que on the other hand work more with a first on first off policy. You typically only remove from the the front and add to the end. 
