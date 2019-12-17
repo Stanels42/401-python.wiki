@@ -1,0 +1,6 @@
+# Read 12
+### Linear Regression
+This is asking how well a set of variables predict different parts of a data set. Most of the simplest predictions are made with a linear formula (I know. Groundbreaking.). But they can be useful in making predictions and forecasts based on past information.
+
+### Machine Learning
+Machine learning is a type of AI that utilizes an algorithm to 'learn' from past experiences. That compares to normal AI that is mainly a complex logic function to mimic a human thought process. There are 3 classifications of machine learning that can be used. Supervised: probably the simplest all it needs is tests and answers to function. The AI will train to be as good as possible at answering the questions as possible. Next, Unsupervised: This is one I'm personally less familiar with but tends to be more open ended. Given a set of data the AI will try to find patterns within. Last, Renforcement: This one is probably what most people think about when they think AI. These bots are given a gaol and work to be as efficient as possible at reaching it. This is the type of process that is used at google with their Deepmind machine.
