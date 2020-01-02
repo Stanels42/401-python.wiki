@@ -1,0 +1,2 @@
+## Cryptography
+The Caesar Cipher is one of the more simple types of cryptography out there. It mainly functions by  offsetting the alphabet and trade out letters. This is similar to the enigma machine that was used by the Germans inn WW2. Their set up had some more features like rotating disks and sending the letters through the system twice. After the advent of computers most encryption became more software focused. Computers have made more complex forms of encryption possible as well as, over time, made those same patterns possible to crack.
