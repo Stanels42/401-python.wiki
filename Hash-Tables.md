@@ -1,0 +1,3 @@
+## Hash Tables
+To my understanding there are 2 parts that make up the table. First the list of indices. This is where the values will be stored in the table. Next and possibly more important is the hash function. This function typically takes in a string and returns an integer of a position in the list. Because there are a limited number of positions in the list each position can contain a list it's self that stores all values of that hash.<br>
+Why do we use them? because a hash table can be considerably faster then just using a list. It cuts down the number of values needed to look through
