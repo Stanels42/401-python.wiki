@@ -1,0 +1,4 @@
+# Docker
+This is a application(?) that allows you to test the comparability of Python in different OS environments. This means messing with less virtual environments and having more consistent performance across multiple machines.But what about the shell we have been using I don't hear you say. Well that is great for isolating the packages to a certain part of the machine but in the end still point back to the install of Python on the OS. The docker is really more like a light weight Linux system that can contain python in itself.
+# APIs
+The start of using APIs is to install the REST framework this will then allow for the adding of API calls. First create an API app that will house the URLs. Similar to models there are serializes that take in the result of the call and clean the input turning it into a format that is more usable by Django.
