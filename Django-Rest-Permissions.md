@@ -1,0 +1,4 @@
+## Permissions
+Much like a lot of aspects of Django, there are easy ways to do everything. In this case there are a lot of build it objects that come with the Django REST framework that allow you to set who can see what information. This ranges from a free for all to Read Only to Admin Only. The thing I was trying to figure out is what is how you can create roles on a server and if then you can add more layers of control for the permissions.
+## Generic Views
+There are 2 types that I saw listed on the document site. Mixins and API. The API are fairly self explanatory. They allow you to create delete read and otherwise manipulate the different aspects of the API on the fly. Mixins are a little more confusing to me. To my understanding they allow you to send more curated and selected parts of the data set that's on the server. That could also be completely incorrect.
