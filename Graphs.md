@@ -1,0 +1,2 @@
+## Graphs
+The reading made graphs seem like a combination of circular linked list and binary trees (circular tree?) where any node can be connected to any other. The structure still starts the same with a root node then the node can have a certain type of connection (called an edge) of either a circular, where each node is aware of the other of a one way connection. Some real world uses are in cases like GPS directions, social media friends lists and recommendations.
