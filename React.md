@@ -1,0 +1,2 @@
+## React
+From the readings the comparison of calling react a mix of both JavaScript and HTML seems really true. Anything you can do in JavaScript you can also do in React. Loops Functions Variables. The biggest difference is that most of the variables are eventually rendered to the page. Some major concepts to grasp are that like with many Model,View, Controller setups you can have the display refresh on a steady timer. Mainly when you are doing re renders don't re display the information just change the value of the contents.
