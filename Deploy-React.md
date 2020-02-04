@@ -1,0 +1,2 @@
+## Deploy React
+First off most of the sites we looked at for Docker can also host react pages. The main requirement being that the site needs to able to compile the app before serving it. The main advantage of react is that using the built in routes in the app you can actually serve the page as a static site. Those routes can handle the different aspects of the page and provide the multiform functionality. There are options to use programs like node to serve the react files to the users.
